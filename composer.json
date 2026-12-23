@@ -1,0 +1,22 @@
+{
+    "name": "avenorpainting/paint-coverage-calculator",
+    "description": "PHP library to estimate paint coverage, coats and litres needed for interior and exterior painting projects.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Avenor Painting and Renovation",
+            "email": "avenorpainting@gmail.com",
+            "homepage": "https://www.avenorpainting.ca/"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AvenorPainting\\PaintCoverage\\": "src/"
+        }
+    },
+    "keywords": ["paint", "coverage", "calculator", "painting", "estimator"]
+}
